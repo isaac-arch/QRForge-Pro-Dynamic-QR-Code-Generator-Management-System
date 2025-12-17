@@ -1,0 +1,40 @@
+body{
+font-family:Segoe UI;
+background:linear-gradient(120deg,#e0f2fe,#f8fafc);
+}
+
+.container{
+text-align:center;
+padding:60px;
+}
+
+.box{
+max-width:500px;
+margin:30px auto;
+background:white;
+padding:25px;
+border-radius:10px;
+animation:fadeIn 1s ease;
+}
+
+button{
+background:#2563eb;
+color:white;
+padding:12px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.job{
+background:white;
+padding:15px;
+margin:10px;
+border-radius:8px;
+display:inline-block;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;}
+}
